@@ -136,3 +136,5 @@ Résumé des décisions et de l'état du projet, pour reprendre dans une nouvell
 3. Expert-comptable frontaliers, contrat de travail, télétravail.
 4. Nom de domaine (après le choix du nom) ; mentions légales et CGV avant de diffuser le site.
 5. Fixer les prix définitifs.
+
+- 02/12 : **point CEO automatique** ([rapport Notion](https://app.notion.com/p/42a143594ba1816ea26dc03f8063feab)). Rien n'a bougé : 4 commandes de test (TD-L581LBDQ = paiement Stripe en mode test), 0 € de CA réel, code inchangé depuis le 13/11, aucune décision validée depuis le 18/11. Gmail toujours déconnecté (DEC-23) et API GitHub en 403 pour les sessions planifiées (DEC-28). Domaines dnfcards.fr / .com toujours libres. Nouvelles décisions : DEC-25 (Graoully, envoi au plus tard le 11/12, plan B « lien finishers »), DEC-26 (ménage de la base Décisions), DEC-27 (rapatrier les entrées de journal des 18/11, 25/11 et 02/12 sur la branche de référence), DEC-28.
