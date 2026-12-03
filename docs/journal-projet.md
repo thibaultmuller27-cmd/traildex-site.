@@ -127,6 +127,9 @@ Résumé des décisions et de l'état du projet, pour reprendre dans une nouvell
 
 - 13/11 : **logo holographique** (mêmes formes que le logo gaming, dégradé holo) et **nouveau dos de carte holo** : validés tels quels (« Parfait ne change rien ») : `docs/design/logo-dnf-cards/holo/`. Pas encore branché dans l'outil d'impression.
 
+- 03/12 : **fichiers MatouBrillant** (impression en série pour les organisateurs) : Graoully et Donon, CMJN, 3 mm de fond perdu, recto puis verso, avec et sans repères : `docs/design/carte-classique-police-logo/organisateurs/matoubrillant/`. À la demande de Thibault, **le dos d'impression n'a plus de cadre** (ni filet, ni étoiles de coin) : aucune ligne près du bord pour ne pas trahir un écart de coupe.
+- 03/12 : essais de cartes avec des illustrations **Des Bosses et Des Bulles** (UTDP, UTMB, Graoully, Donon) et le dos violet DNF Cards sans cadre, en PDF MatouBrillant. **Non enregistrés dans le dépôt** : il faut l'accord écrit de DBDB avant tout usage réel.
+
 ## Vision (rappel de Thibault, 10/11)
 **On commence petit, en activité accessoire, avec un petit chiffre d'affaires** (sous le seuil CCSS ≈ 38 200 €/an). **Si ça prend, Thibault envisage de démissionner pour créer une vraie marque de sport et faire grandir le CA.** Objectif long terme : une marque forte dans le sport (le « trophée moderne » du sportif amateur, humour « Déjà Nostalgique du Finish »), d'abord le trail en France, puis d'autres sports, collection, appli, collaborations, produits dérivés. Toute recommandation doit garder ces deux temps en tête : peu de risque et peu de dépenses maintenant, des choix qui permettent de grandir ensuite (marque protégée, outils qui passent à l'échelle).
 
