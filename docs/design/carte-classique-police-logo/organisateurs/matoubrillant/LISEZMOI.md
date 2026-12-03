@@ -11,7 +11,7 @@ Préparés selon la fiche « Jeux de cartes, préparer son fichier » de MatouBr
 | Un seul PDF, une face par page, recto puis verso | Oui : page 1 recto, page 2 verso, un PDF par organisation |
 | Un PDF avec et un sans repères | `_avec-reperes` (traits de coupe) et `_sans-reperes` |
 
-- **Dos sans cadre** (demande de Thibault, 03/12/2026) : le cadre arc-en-ciel, le filet blanc et les étoiles des coins du dos holo sont retirés pour l'impression, aucune ligne près du bord ne peut trahir un écart de coupe. Le reste du dos (fond violet, logo holo, devise) est inchangé. Source : `verso-sans-cadre.svg` (dérivé de `docs/design/logo-dnf-cards/holo/source/verso.svg`).
+- **Dos sans cadre** (demande de Thibault, 03/12/2026) : le cadre arc-en-ciel, le filet blanc et les étoiles des coins du dos holo sont retirés pour l'impression, aucune ligne près du bord ne peut trahir un écart de coupe. Fond en dégradé violet → vert (version « C », choisie par Thibault le 03/12/2026) ; logo holo, étoiles et devise inchangés. Source : `verso-sans-cadre.svg` (dérivé de `docs/design/logo-dnf-cards/holo/source/verso.svg`).
 - **Coins :** sans cadre au dos, le standard de 6 mm passe aussi ; 3,5 mm reste le plus sûr pour le logo du recto (voir `BAT-controle_coupe-3-5mm.jpg` : ligne rose = découpe à 3,5 mm, ligne bleue = marge de 3 mm).
 - Rectos repris de l'aperçu validé (`../apercu.png`, carte « Marathon du Donon » et « Légende du Graoully ») ; seule la ligne prénom / N° a été remontée d'environ 1 mm pour la marge de sécurité. Les sources complètes (données, tracés) ne sont plus dans le dépôt : pour une nouvelle version, il faut refaire la carte.
 - Les couleurs néon et holo perdent un peu d'éclat en CMJN : prendre l'option **BAT numérique**.

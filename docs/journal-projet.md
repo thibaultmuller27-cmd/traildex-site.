@@ -127,7 +127,7 @@ Résumé des décisions et de l'état du projet, pour reprendre dans une nouvell
 
 - 13/11 : **logo holographique** (mêmes formes que le logo gaming, dégradé holo) et **nouveau dos de carte holo** : validés tels quels (« Parfait ne change rien ») : `docs/design/logo-dnf-cards/holo/`. Pas encore branché dans l'outil d'impression.
 
-- 03/12 : **fichiers MatouBrillant** (impression en série pour les organisateurs) : Graoully et Donon, CMJN, 3 mm de fond perdu, recto puis verso, avec et sans repères : `docs/design/carte-classique-police-logo/organisateurs/matoubrillant/`. À la demande de Thibault, **le dos d'impression n'a plus de cadre** (ni filet, ni étoiles de coin) : aucune ligne près du bord pour ne pas trahir un écart de coupe.
+- 03/12 : **fichiers MatouBrillant** (impression en série pour les organisateurs) : Graoully et Donon, CMJN, 3 mm de fond perdu, recto puis verso, avec et sans repères : `docs/design/carte-classique-police-logo/organisateurs/matoubrillant/`. À la demande de Thibault, **le dos d'impression n'a plus de cadre** (ni filet, ni étoiles de coin) : aucune ligne près du bord pour ne pas trahir un écart de coupe. Fond du dos passé en **dégradé violet → vert** (version C, choisie par Thibault).
 - 03/12 : essais de cartes avec des illustrations **Des Bosses et Des Bulles** (UTDP, UTMB, Graoully, Donon) et le dos violet DNF Cards sans cadre, en PDF MatouBrillant. **Non enregistrés dans le dépôt** : il faut l'accord écrit de DBDB avant tout usage réel.
 
 ## Vision (rappel de Thibault, 10/11)
