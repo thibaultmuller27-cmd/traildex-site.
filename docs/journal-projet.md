@@ -139,3 +139,5 @@ Résumé des décisions et de l'état du projet, pour reprendre dans une nouvell
 3. Expert-comptable frontaliers, contrat de travail, télétravail.
 4. Nom de domaine (après le choix du nom) ; mentions légales et CGV avant de diffuser le site.
 5. Fixer les prix définitifs.
+
+- 06/12 : **idée de nouveau projet : « Trustpilot des influenceurs »** (référencer créateurs et contenus, lien Insta/TikTok/Strava, avis vérifiés croisés marques ↔ créateurs). Note de cadrage et business model : `docs/projets/plateforme-avis-influenceurs.md`. Pilote proposé dans la niche trail/outdoor, en synergie avec TrailDex. En attente des décisions de Thibault ; aucun contact ni dépense.
