@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&display=swap">
+<canvas id="c" width="1720" height="2400"></canvas>
+<script src="../../../glyphs.js"></script>
+<script>
+// Carte organisateur « standard » : identique pour tous les participants (sans prénom, chrono ni numéro).
+const INK = "#12092e", RED = "#ff2a33", WHITE = "#ffffff", MUTE = getMute()
+function getMute() { return "#cab1b1" }
+const img = s => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.src = s })
+document.fonts.load("500 16px 'JetBrains Mono'").then(async () => {
+  const x = document.getElementById("c").getContext("2d"); x.scale(2, 2); x.imageSmoothingQuality = "high"
+  x.drawImage(await img("base.png"), 0, 0, 860, 1200)
+  // 3e statistique : l'édition à la place du chrono
+  x.font = "500 16px 'JetBrains Mono'"; x.fillStyle = MUTE; x.letterSpacing = "3px"; x.fillText("ÉDITION", 602, 1058); x.letterSpacing = "0px"
+  DNFLOGO.text(x, "2027", 602, 1072, 32, { fill: WHITE, stroke: INK, sw: 5 })
+  // étiquette FINISHER à la place du prénom
+  const nw = DNFLOGO.width("FINISHER", 26) + 40; x.save(); x.translate(48, 1112); x.beginPath()
+  ;[[10, 0], [nw, 0], [nw, 36], [nw - 10, 46], [0, 46], [0, 10]].forEach(([a, b], i) => i ? x.lineTo(a, b) : x.moveTo(a, b)); x.closePath()
+  x.fillStyle = RED; x.fill(); x.lineWidth = 4; x.strokeStyle = INK; x.lineJoin = "round"; x.stroke(); DNFLOGO.text(x, "FINISHER", 16, 10, 26, { fill: INK }); x.restore()
+  document.title = "done"
+})
+</script>

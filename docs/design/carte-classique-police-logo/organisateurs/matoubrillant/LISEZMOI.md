@@ -17,6 +17,12 @@ Préparés selon la fiche « Jeux de cartes, préparer son fichier » de MatouBr
 - Les couleurs néon et holo perdent un peu d'éclat en CMJN : prendre l'option **BAT numérique**.
 - Rien n'a été envoyé : c'est Thibault qui passe commande.
 
+## Carte standard (identique pour tous les participants), 08/12/2026
+
+`DNF-Cards_Legende-du-Graoully_STANDARD_recto-verso_{sans,avec}-reperes.pdf` : format Pokémon 63 × 88 mm, sans prénom, chrono ni numéro. L'étiquette du prénom devient « FINISHER » et le chrono devient « ÉDITION 2027 ». Aperçu : `apercu_Legende-du-Graoully_standard.jpg`. Source : `source-standard/` (recto retouché `base.png` + textes ajoutés par `card.html`, police `../../glyphs.js`).
+
+Fond perdu des rectos classiques : obtenu en prolongeant les bords (plus de reflet en miroir qui recopiait des morceaux d'éléments dans le fond perdu).
+
 ## Prix relevés sur le configurateur (08/12/2026)
 
 Produit « Cartes et jeux 100% personnalisés » (matoubrillant.fr/product/cartes-personnalises), 6,3 × 8,8 cm, recto verso, couleurs, couché mi-mat 350 g, pelliculage mat recto verso, coins 4 mm, sous film par lot, livraison incluse, délai J+8. Prix affichés comme HT ; le BAT numérique (+10 €) semble s'ajouter à part. À reconfirmer sur le site au moment de commander.
