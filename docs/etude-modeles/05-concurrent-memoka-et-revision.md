@@ -24,6 +24,12 @@
 - Aucune carte personnalisée vendue directement au coureur.
 - Aucune grille de prix publique.
 
+### Les cartes des 25h Qui Courent (galerie lue le 10/12/2026) ✅
+- Environ 90 cartes « à la Pokémon » : illustration cartoon de la personne, points de vie (« PV »), une « attaque » humoristique (par exemple « Argument d'autorité : Tu ne le sais pas encore mais Ludo a déjà gagné »), un objectif (« 25 boucles »), un numéro (#01-003) et un artiste crédité (Gabriel Bargiel).
+- On y trouve des **stars du trail** (Ludovic Pommeret, Mathieu Blanchard, Blandine L'hirondel, Stéphanie Gicquel), des cyclistes et des influenceurs running.
+- La carte #01-000, « La communauté », est une **carte participant générique** avec un emplacement « Inscris ton prénom » et « N° dossard » à remplir à la main.
+- Le formulaire de devis demande : nom ou raison sociale, e-mail, adresse, téléphone, événement, nombre de modèles, quantité totale, commentaire.
+
 ## 2. Ce qui change dans notre analyse
 
 1. **« Aucune concurrence directe » n'est plus vrai côté B2B.** Un acteur fait déjà des cartes collector pour des organisateurs d'événements, et il a au moins un événement lié à la course à pied. Le créneau est jeune, mais il est ouvert. Il faut aller vite sur le trail et sur le Grand Est.
