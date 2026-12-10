@@ -1,6 +1,7 @@
 # Étude business model TrailDex — synthèse et recommandation
 
 *22 octobre 2026. Synthèse des rapports des 4 agents : `01-marche.md`, `02-finances.md`, `03-commercial.md`, `04-operations.md` (sources détaillées dans chaque fichier).*
+*Mise à jour du 10/12/2026 : concurrent Memoka, coût réel d'une carte unique et offre révisée dans `05-concurrent-memoka-et-revision.md`.*
 *Légende : ✅ vérifié (source citée) · 🔎 estimation raisonnée · ⚠️ hypothèse à valider. Aucun chiffre de ventes n'est réel : TrailDex n'a encore rien vendu.*
 
 ## 1. Résumé exécutif
