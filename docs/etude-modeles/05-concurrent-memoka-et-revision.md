@@ -11,7 +11,7 @@
 - **Finitions** : holographique, micro-textures, vernis brillant ou mat, tranche dorée.
 - **Une application** (iOS et Android) : chaque carte a un code unique. On la scanne pour l'ajouter à sa collection et l'authentifier.
 - Ils mettent en avant l'absence d'IA : « Aucun visuel généré par IA ».
-- **Clients affichés** : ZEvent (plusieurs éditions), Paris Games Week 2026, un salon TCG à Bordeaux, et **« 25h Qui Courent »** (06–07/11/2026, 90 cartes aux noms de coureurs et de créateurs, dont « Clem Qui Court »). Le site ne précise pas le format de cet événement ; ⚠️ vérifier que c'est une course à pied.
+- **Clients affichés** : ZEvent (plusieurs éditions), Paris Games Week 2026, un salon TCG à Bordeaux, et **« 25h Qui Courent »** (06–07/11/2026, 90 cartes aux noms de coureurs et de créateurs, dont « Clem Qui Court »). Thibault confirme (10/12) que c'est un événement de course à pied : **Memoka est déjà présent sur le running**.
 - **Prix** : aucun prix public. On passe par un formulaire de devis.
 
 **L'entreprise** ✅
